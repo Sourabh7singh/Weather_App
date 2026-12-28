@@ -62,7 +62,7 @@ nav {
 
 .nav-btn {
   cursor: pointer;
-  border-radius: 34px;
+  border-radius: 24px;
   padding: 10px 20px;
   display: flex;
   justify-content: center;
@@ -74,12 +74,12 @@ nav {
   font-weight: 500;
   backdrop-filter: blur(10px);
   -webkit-backdrop-filter: blur(10px);
-  transition: all 0.3s ease;
+  transition: all 0.1s ease;
 }
 
 .nav-btn:hover {
   background: rgba(255, 255, 255, 0.2);
-  transform: translateY(-2px);
+  transform: translateY(-1px);
   box-shadow: 0 4px 15px rgba(0,0,0,0.2);
 }
 
@@ -89,14 +89,11 @@ nav {
 
 .searchcontainer {
   display: flex;
-  width: 40%;
+  width: 4  0%;
   position: relative;
   align-items: center;
 }
 
-#searchbtn {
-  display: none;
-}
 
 #searchbox, #side-bar-searchbox {
   outline: none;
@@ -120,13 +117,19 @@ nav {
   font-size: 1rem;
 }
 
-.searchcontainer label {
+#searchicon {
   position: absolute;
-  left: 10px;
-  display: flex;
-  align-items: center;
-  fill: rgba(255,255,255,0.6);
-  transition: fill 0.3s ease;
+  left: 2%;
+  top: auto;    
+  z-index: 1;
+}
+
+#clearicon {
+  position: absolute;
+  right: 3%;
+  top: auto;
+  z-index: 1;
+  cursor: pointer;
 }
 #searchbox:focus ~ label, .searchcontainer:hover label {
   fill: white;
